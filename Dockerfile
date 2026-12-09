@@ -9,7 +9,7 @@ WORKDIR /app
 
 COPY --chown=node:node . ./
 
-RUN npm install
+RUN npm install --ignore-scripts
 
 EXPOSE 3000
 
